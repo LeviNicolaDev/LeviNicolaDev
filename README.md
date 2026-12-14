@@ -1,7 +1,7 @@
 Desenvolvedor Back-End
 -------------------
 
-Desenvolvedor Back-End com foco em C# e .NET, atuando no desenvolvimento de APIs REST, sistemas web e integração com bancos de dados. Experiência com SQL Server, Git, Docker e Azure.
+Foco em C# e .NET, atuando no desenvolvimento de APIs REST, sistemas web e integração com bancos de dados. Experiência com SQL Server, Git, Docker e Azure.
 
 <a href="https://github.com/anuraghazra/github-readme-stats" ><img height=180em align="center" src="https://github-readme-stats.vercel.app/api?username=LeviNicolaDev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" /></a><a href="https://github.com/anuraghazra/convoychat" ><img height=180em align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=LeviNicolaDev&layout=compact&theme=tokyonight&card_width=320" /></a>
 
